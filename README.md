@@ -1,84 +1,83 @@
 # bike-sharing-dashboard
-Dashboard interaktif berbasis **Streamlit** untuk menganalisis pola penyewaan sepeda berdasarkan **bulan**, **hari kerja**, dan **hari libur**.
+## Deskripsi
+Dashboard ini dibuat menggunakan **Streamlit** sebagai media interaktif untuk menyampaikan hasil analisis data penyewaan sepeda.
 
-Proyek ini menggunakan dataset bike sharing yang divisualisasikan melalui grafik dan insight sederhana untuk membantu memahami tren penyewaan sepeda.
+Dashboard menampilkan visualisasi dan insight berdasarkan:
+- bulan
+- hari kerja
+- hari libur
 
-## 📌 Deskripsi Dashboard
-Dashboard ini dibuat menggunakan **Python** dan **Streamlit** dengan beberapa fitur utama, yaitu:
-### 🔹 Filter Bulan
-Pengguna dapat memilih bulan tertentu untuk melihat data penyewaan sepeda sesuai bulan yang dipilih.
-### 🔹 Ringkasan Data
-Menampilkan informasi:
-- **Total Penyewaan**
-- **Rata-rata Penyewaan**
-### 🔹 Insight Hari Kerja vs Libur
-Dashboard membandingkan rata-rata jumlah penyewaan pada:
-- **Hari kerja**
-- **Hari libur**
+Sehingga pengguna dapat memahami pola tren penyewaan sepeda secara lebih mudah.
 
-Serta menampilkan:
-- selisih jumlah penyewaan
-- persentase perbedaan
+---
 
-### 🔹 Visualisasi Grafik
-Terdapat 2 visualisasi utama:
-- **Bar chart** perbandingan hari kerja vs libur
+## Fitur Dashboard
+Dashboard memiliki beberapa fitur utama, yaitu:
+
+- **Filter bulan** untuk melihat data berdasarkan bulan tertentu
+- **Ringkasan data** berupa total dan rata-rata penyewaan
+- **Perbandingan hari kerja dan hari libur**
+- **Bar chart** perbandingan rata-rata penyewaan
 - **Line chart** tren penyewaan per bulan
-### 🔹 Insight Bulanan
-Menampilkan:
-- bulan dengan penyewaan tertinggi
-- bulan dengan penyewaan terendah
+- **Insight bulan tertinggi dan terendah**
 
-## 🛠️ Tools & Library
-Library yang digunakan sesuai file `requirements.txt`:
-- `streamlit`
-- `pandas`
-- `matplotlib`
-- `seaborn`
+---
 
-## 📂 Struktur File
+## Setup Environment
+Sebelum menjalankan dashboard, pastikan membuat **virtual environment terlebih dahulu** untuk menghindari konflik versi library.
+
+### 1. Membuat Virtual Environment
 ```bash
-├── dashboard.py
-├── main_data.csv
-├── requirements.txt
-└── README.md
+python -m venv venv
 ```
 
-## ▶️ Cara Menjalankan Dashboard
-### 1. Install dependencies
+### 2. Mengaktifkan Virtual Environment
+#### Windows
+```bash
+venv\Scripts\activate
+```
 
+#### Mac/Linux
+```bash
+source venv/bin/activate
+```
+
+### 3. Masuk ke Folder Project
+```bash
+cd Downloads\Submission
+```
+
+### 4. Install Dependencies
 ```bash
 pip install -r requirements.txt
 ```
-### 2. Jalankan Streamlit
+
+---
+
+## Menjalankan Dashboard
+Jalankan perintah berikut untuk membuka dashboard Streamlit secara local:
+
 ```bash
 streamlit run dashboard.py
 ```
 
 ---
 
-## 📊 Dataset
-Dataset utama yang digunakan adalah:
-
-- `main_data.csv`
-
-Kolom penting yang digunakan dalam dashboard:
-
-- `mnth` → bulan
-- `cnt` → jumlah penyewaan
-- `workingday` → kategori hari
-  - `0` = libur
-  - `1` = hari kerja
+## Struktur File
+```bash
+Submission/
+├── dashboard.py
+├── main_data.csv
+├── requirements.txt
+└── README.md
+```
 
 ---
 
-## 📈 Hasil Analisis
-Dashboard membantu menganalisis beberapa insight, seperti:
+## Insight Hasil Analisis
+Beberapa insight yang dapat diperoleh dari dashboard:
 
-- perbandingan penyewaan antara hari kerja dan hari libur
-- tren rata-rata penyewaan per bulan
-- identifikasi bulan dengan penyewaan tertinggi dan terendah
-
----
-## 👨‍💻 Author
-Dibuat sebagai proyek analisis data dan dashboard visualisasi menggunakan Streamlit.
+- perbandingan jumlah penyewaan pada hari kerja dan hari libur
+- tren rata-rata penyewaan berdasarkan bulan
+- identifikasi bulan dengan penyewaan tertinggi
+- identifikasi bulan dengan penyewaan terendah
