@@ -1,53 +1,18 @@
-# bike-sharing-dashboard
+# Bike Sharing Dashboard 🚲
+
 ## Deskripsi
-Dashboard ini dibuat menggunakan **Streamlit** sebagai media interaktif untuk menyampaikan hasil analisis data penyewaan sepeda.
-
-Dashboard menampilkan visualisasi dan insight berdasarkan:
-- bulan
-- hari kerja
-- hari libur
-
-Sehingga pengguna dapat memahami pola tren penyewaan sepeda secara lebih mudah.
-
----
-
-## Fitur Dashboard
-Dashboard memiliki beberapa fitur utama, yaitu:
-
-- **Filter bulan** untuk melihat data berdasarkan bulan tertentu
-- **Ringkasan data** berupa total dan rata-rata penyewaan
-- **Perbandingan hari kerja dan hari libur**
-- **Bar chart** perbandingan rata-rata penyewaan
-- **Line chart** tren penyewaan per bulan
-- **Insight bulan tertinggi dan terendah**
+Proyek ini bertujuan untuk menganalisis pola penyewaan sepeda menggunakan dataset Bike Sharing. Analisis dilakukan untuk mengetahui perbandingan jumlah penyewaan berdasarkan **bulan** serta **hari kerja dan hari libur**.
 
 ---
 
 ## Setup Environment
-Sebelum menjalankan dashboard, pastikan membuat **virtual environment terlebih dahulu** untuk menghindari konflik versi library.
 
-### 1. Membuat Virtual Environment
-```bash
-python -m venv venv
-```
+### 1. Install Python
+Pastikan Python sudah terinstall di komputer Anda.
 
-### 2. Mengaktifkan Virtual Environment
-#### Windows
-```bash
-venv\Scripts\activate
-```
+### 2. Install Library
+Jalankan perintah berikut pada CMD / Terminal:
 
-#### Mac/Linux
-```bash
-source venv/bin/activate
-```
-
-### 3. Masuk ke Folder Project
-```bash
-cd Downloads\Submission
-```
-
-### 4. Install Dependencies
 ```bash
 pip install -r requirements.txt
 ```
@@ -55,29 +20,49 @@ pip install -r requirements.txt
 ---
 
 ## Menjalankan Dashboard
-Jalankan perintah berikut untuk membuka dashboard Streamlit secara local:
+
+Masuk ke folder project:
 
 ```bash
-streamlit run dashboard.py
+cd submission
+```
+
+Jalankan aplikasi Streamlit:
+
+```bash
+python -m streamlit run dashboard.py
 ```
 
 ---
 
-## Struktur File
+## Struktur Direktori
+
 ```bash
-Submission/
+submission/
 ├── dashboard.py
 ├── main_data.csv
+├── notebook.ipynb
+├── README.md
 ├── requirements.txt
-└── README.md
+└── url.txt
 ```
 
 ---
 
-## Insight Hasil Analisis
-Beberapa insight yang dapat diperoleh dari dashboard:
+## Insight Analisis
 
-- perbandingan jumlah penyewaan pada hari kerja dan hari libur
-- tren rata-rata penyewaan berdasarkan bulan
-- identifikasi bulan dengan penyewaan tertinggi
-- identifikasi bulan dengan penyewaan terendah
+### 1. Berdasarkan Bulan
+- Dashboard menampilkan tren rata-rata jumlah penyewaan sepeda pada setiap bulan.
+- Dapat diketahui bulan dengan jumlah penyewaan tertinggi dan terendah.
+
+### 2. Berdasarkan Hari
+- Hari kerja memiliki jumlah penyewaan yang berbeda dibandingkan hari libur.
+- Perbandingan ini membantu memahami pola penggunaan sepeda untuk aktivitas rutin maupun non-rutin.
+
+---
+
+## Dashboard
+Dashboard interaktif dibuat menggunakan Streamlit untuk memvisualisasikan:
+- Tren penyewaan berdasarkan bulan
+- Perbandingan hari kerja vs hari libur
+- Ringkasan total dan rata-rata penyewaan
